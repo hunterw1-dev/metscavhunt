@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page {
+    size: 110mm 210mm; /* Phone / small tablet portrait dimension */
+    margin: 10mm 8mm;
+    background-color: #0f141c;
+  }
+  
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #e2e8f0;
+    background-color: #0f141c;
+    line-height: 1.45;
+    font-size: 9.5pt;
+  }
+  
+  .header-card {
+    background: linear-gradient(135deg, #8b1e1e, #4a0e0e);
+    border: 1px solid #b91c1c;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+  
+  .badge {
+    display: inline-block;
+    background-color: #d97706;
+    color: #111827;
+    font-size: 7pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+  
+  h1 {
+    margin: 4px 0 2px 0;
+    font-size: 14pt;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+  }
+  
+  .sub {
+    font-size: 8pt;
+    color: #fca5a5;
+    margin: 0;
+  }
+  
+  .quest-card {
+    background-color: #1a2232;
+    border: 1px solid #2d3b55;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+  
+  .quest-header {
+    border-bottom: 1px solid #2d3b55;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+  }
+  
+  .quest-title {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #f6ad55;
+    margin: 0 0 2px 0;
+  }
+  
+  .quest-loc {
+    font-size: 7.5pt;
+    font-weight: 600;
+    color: #60a5fa;
+    display: inline-block;
+    background: #1e293b;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #3b82f6;
+  }
+  
+  .clue-box {
+    background-color: #242f44;
+    border-left: 3px solid #f6ad55;
+    padding: 6px 8px;
+    border-radius: 0 6px 6px 0;
+    font-size: 8.5pt;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    font-style: italic;
+  }
+  
+  .task-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+  }
+  
+  .task-item {
+    margin-bottom: 7px;
+    display: table;
+    width: 100%;
+    font-size: 8.5pt;
+  }
+  
+  .task-checkbox {
+    display: table-cell;
+    width: 18px;
+    vertical-align: top;
+    padding-top: 1px;
+  }
+  
+  .box-icon {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 3px;
+  }
+  
+  .task-content {
+    display: table-cell;
+    vertical-align: top;
+    color: #e2e8f0;
+  }
+  
+  .task-highlight {
+    color: #38bdf8;
+    font-weight: 600;
+  }
+  
+  .latin-tag {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    color: #fde047;
+  }
+  
+  .answer-space {
+    margin-top: 4px;
+    border-bottom: 1px dashed #475569;
+    height: 14px;
+    width: 95%;
+  }
+
+  .bonus-card {
+    background: linear-gradient(135deg, #1e1b4b, #2e1065);
+    border: 1px solid #a855f7;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    page-break-inside: avoid;
+  }
+  
+  .bonus-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #d8b4fe;
+    margin: 0 0 4px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="header-card">
+  <div class="badge">The Met • Greek & Roman Art</div>
+  <h1>Roman Scavenger Hunt</h1>
+  <p class="sub">1st Floor • Galleries 150–172</p>
+</div>
+
+<!-- Quest 1 -->
+<div class="quest-card">
+  <div class="quest-header">
+    <div class="quest-title">1. The Fresco Bedroom</div>
+    <span class="quest-loc">📍 Gallery 165 (Boscoreale Villa)</span>
+  </div>
+  <div class="clue-box">
+    Step inside a real <span class="latin-tag">cubiculum</span> preserved by Mt. Vesuvius's volcanic ash in 79 CE.
+  </div>
+  <ul class="task-list">
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Illusion Hunt:</span> Find a painted <em>trompe-l'œil</em> building or balcony that looks like an open window.
+      </div>
+    </li>
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Still Life:</span> Spot the transparent glass bowl filled with fruit. Name one fruit you recognize:
+        <div class="answer-space"></div>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- Quest 2 -->
+<div class="quest-card">
+  <div class="quest-header">
+    <div class="quest-title">2. Imperial Power & Hair</div>
+    <span class="quest-loc">📍 Gallery 168 / 169 (Portraiture)</span>
+  </div>
+  <div class="clue-box">
+    Romans used portraits as propaganda. Hairstyle and expression conveyed power or intellect.
+  </div>
+  <ul class="task-list">
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Emperor Bust:</span> Find a clean-shaven ruler vs. a bearded philosopher-emperor (e.g., Marcus Aurelius). Name him:
+        <div class="answer-space"></div>
+      </div>
+    </li>
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Roman Empress:</span> Locate a female portrait with high curls or coiled braids. How would you describe the hairstyle?
+        <div class="answer-space"></div>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- Quest 3 -->
+<div class="quest-card">
+  <div class="quest-header">
+    <div class="quest-title">3. Myth in Stone (Sarcophagi)</div>
+    <span class="quest-loc">📍 Gallery 166 / 168</span>
+  </div>
+  <div class="clue-box">
+    Look for high-relief marble caskets decorated with energetic mythological scenes.
+  </div>
+  <ul class="task-list">
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Triumph of Bacchus:</span> Find the sarcophagus depicting Dionysus (Bacchus). Circle 2 creatures carved into the stone:
+        <br><span style="font-size: 7.5pt; color: #93c5fd;">[ Lion / Panther / Satyr / Maenad / Elephant ]</span>
+      </div>
+    </li>
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Symbolism:</span> Why celebrate wine and joy on a burial tomb?
+        <div class="answer-space"></div>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- Quest 4 -->
+<div class="quest-card">
+  <div class="quest-header">
+    <div class="quest-title">4. Ancient Blown Glass</div>
+    <span class="quest-loc">📍 Gallery 167 (Roman Minor Arts)</span>
+  </div>
+  <div class="clue-box">
+    Ancient glass was often clear or colorful, but centuries buried in soil changed its surface.
+  </div>
+  <ul class="task-list">
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Head Flask:</span> Find a molded blown glass bottle shaped like a head or grapes.
+      </div>
+    </li>
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Iridescence:</span> What creates the rainbow sheen on ancient glass according to the display label?
+        <div class="answer-space"></div>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- Quest 5 -->
+<div class="quest-card">
+  <div class="quest-header">
+    <div class="quest-title">5. Bronze Gods & Soldiers</div>
+    <span class="quest-loc">📍 Gallery 168 / 170</span>
+  </div>
+  <div class="clue-box">
+    Romans kept household shrines (<span class="latin-tag">lararia</span>) and outfitted their legionaries in bronze.
+  </div>
+  <ul class="task-list">
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Bronze Deity:</span> Spot a small statuette of Mercury (wings), Minerva (helmet), or Jupiter (thunderbolt).
+      </div>
+    </li>
+    <li class="task-item">
+      <div class="task-checkbox"><span class="box-icon"></span></div>
+      <div class="task-content">
+        <span class="task-highlight">Legionary Armor:</span> Find a piece of Roman military gear (helmet, buckle, or gladius hilt).
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- Bonus Quest -->
+<div class="bonus-card">
+  <div class="bonus-title">⭐ Bonus: Epigraphy Challenge</div>
+  <div class="task-content" style="font-size: 8.5pt;">
+    Find any marble tombstone, altar, or monument with carved Roman capital letters.
+    <br><br>
+    <strong>Copy 1 abbreviation or word:</strong>
+    <div class="answer-space" style="border-bottom-color: #c084fc;"></div>
+    <span style="font-size: 7.5pt; color: #e9d5ff;">Tip: Look for <span class="latin-tag">D·M</span> (Dis Manibus), <span class="latin-tag">IMP</span>, <span class="latin-tag">AUG</span>, or <span class="latin-tag">VIX·ANN</span>.</span>
+  </div>
+</div>
+
+</body>
+</html>
